@@ -1,2 +1,1 @@
-# scraper-bot
-Automated web‑scraping bot with modular extractors and error‑handling. Live source code available in the repository.
+A powerful, modular web‑scraping bot built for speed, reliability, and real‑world data extraction. Designed to handle messy websites, dynamic content, and automation workflows with ease. Explore the full live source code here:https://github.com/gon126/scraper-bot
